@@ -1,5 +1,4 @@
-Welcome to the jekyll-now wiki!
+Welcome to wiki home!
 
 Pages:
- 
-* [Adding Icons](https://github.com/barryclark/jekyll-now/wiki/Adding-Icons)
+
